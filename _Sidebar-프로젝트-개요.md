@@ -17,5 +17,5 @@
     <li><a href="">리뷰 상세</a></li>
     <li><a href="">향수 제품 상세</a></li>
     <li><a href="">마이페이지</a></li>
-    <li><a href=""><a>유저 정보 수정</a></li>
+    <li><a href="">유저 정보 수정</a></li>
 </ul>
