@@ -12,7 +12,7 @@
     <li><a href="">로그인</a></li>
     <li><a href="">리뷰</a></li>
     <li><a href="">리뷰 작성</a></li>
-    <li><a href="">브랜드 목록</a></li>
+    <li><a href="https://github.com/read-a-perfume/frontend/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8">브랜드 목록</a></li>
     <li><a href="">브랜드 페이지</a></li>
     <li><a href="">리뷰 상세</a></li>
     <li><a href="">향수 제품 상세</a></li>
