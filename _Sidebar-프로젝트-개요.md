@@ -8,7 +8,7 @@
 <h1>페이지 기능</h1>
 <ul>
     <li><a href="">홈</a></li>
-    <li><a href="">회원가입</a></li>
+    <li><a href="https://github.com/read-a-perfume/frontend/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85">회원가입</a></li>
     <li><a href="">로그인</a></li>
     <li><a href="">리뷰</a></li>
     <li><a href="">리뷰 작성</a></li>
