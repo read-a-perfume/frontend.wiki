@@ -17,5 +17,5 @@
     <li><a href="">리뷰 상세</a></li>
     <li><a href="">향수 제품 상세</a></li>
     <li><a href="https://github.com/read-a-perfume/frontend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80">마이페이지</a></li>
-    <li><a href="">유저 정보 수정</a></li>
+    <li><a href="https://github.com/read-a-perfume/frontend/wiki/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95">유저 정보 수정</a></li>
 </ul>
