@@ -1,5 +1,5 @@
 <h1>프로젝트 개요</h1>
-<a heft=""><h2>Wiki Home</h2></a>
+<h2><a heft="">Wiki Home</a></h2>
 <ul>
     <li><a href="">프로젝트 설명</a></li>
     <li><a href="">skill</a></li>
