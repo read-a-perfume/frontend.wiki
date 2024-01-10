@@ -28,7 +28,7 @@ const useFormValidateReview = () => {
   const dayType = useController({
     name: 'dayType', // defaultsvalues 저장한 객체 키
     control,
-    //규칙
+    //유효성 검사와 규칙
     rules: {
       ...reviwFormValidation.dayType,
     },
