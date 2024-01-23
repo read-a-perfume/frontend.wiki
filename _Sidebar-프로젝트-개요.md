@@ -3,7 +3,7 @@
 <ul>
     <li><a href="https://github.com/read-a-perfume/frontend/wiki/React-hook-form">React-hook-form issues</a></li>
     <li><a href="https://github.com/read-a-perfume/frontend/wiki/React-Query">React-Query issues</a></li>
-    <li><a href="">Performance issues</a></li>
+    <li><a href="https://github.com/read-a-perfume/frontend/wiki/%EC%84%B1%EB%8A%A5%EC%B5%9C%EC%A0%81%ED%99%94">Performance issues</a></li>
 </ul>
 <h1>페이지 기능</h1>
 <ul>
