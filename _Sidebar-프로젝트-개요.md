@@ -1,4 +1,4 @@
-<h1><a href="">Wiki Home</a></h1>
+<h1><a href="https://github.com/read-a-perfume/frontend/wiki">Wiki Home</a></h1>
 <h1>기술적과제</h1>
 <ul>
     <li><a href="https://github.com/read-a-perfume/frontend/wiki/React-hook-form">React-hook-form issues</a></li>
