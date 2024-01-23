@@ -1,9 +1,9 @@
 <h1><a href="">Wiki Home</a></h1>
 <h1>기술적과제</h1>
 <ul>
-    <li><a href="">페이지1</a></li>
-    <li><a href="">페에지2</a></li>
-    <li><a href="">페이지3</a></li>
+    <li><a href="https://github.com/read-a-perfume/frontend/wiki/React-hook-form">React-hook-form issues</a></li>
+    <li><a href="">React-Query issues</a></li>
+    <li><a href="">Perfomence issues</a></li>
 </ul>
 <h1>페이지 기능</h1>
 <ul>
